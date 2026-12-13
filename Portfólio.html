@@ -1,0 +1,118 @@
+<!DOCTYPE html> <!-- Avisa que o arquivo é HTML5 -->
+<html lang="pt-br"> <!-- Abre o site em português -->
+<head> <!-- Guarda configurações e estilos -->
+  <meta charset="UTF-8"> <!-- Evita erro de acento -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta o site ao celular ou PC -->
+  <title>Alien Stage</title> <!-- Nome na aba do navegador -->
+
+  <style> /* Abre o CSS */
+    body { background: #24133d; color: #fff; font-family: Arial; margin: 0; padding: 15px; } /* Fundo roxo, letra branca e espaçamento */
+    nav { background: #160b26; padding: 10px; border-radius: 10px; text-align: center; margin-bottom: 20px; } /* Menu escuro e arredondado */
+    nav a, p a { color: #d8b4fe; font-weight: bold; } /* Links em lilás e negrito */
+    nav a { text-decoration: none; margin: 4px 8px; display: inline-block; } /* Organização dos links */
+    .cartao { background: #361d5c; border: 2px solid #7e22ce; border-radius: 15px; padding: 18px; max-width: 650px; margin: 0 auto 25px; box-sizing: border-box; } /* Caixa de cada página */
+    .personagem { background: #49287a; border-radius: 12px; padding: 15px; margin-top: 15px; } /* Cartão interno dos personagens */
+    h1, h2, h3 { color: #e9d5ff; margin-top: 0; } /* Títulos em lilás claro */
+    img { width: 100%; max-width: 140px; height: 140px; object-fit: cover; border-radius: 10px; background: #160b26; display: block; margin-bottom: 10px; border: 2px solid #a855f7; } /* Imagens dos personagens */
+    .capa-img { width: 100%; max-width: 500px; height: auto; object-fit: contain; margin: 15px auto; } /* Capa inteira, sem cortes */
+    @media (max-width: 500px) { .cartao { padding: 14px; } h1 { font-size: 24px; } } /* Ajuste para telas pequenas */
+  </style> <!-- Fecha o CSS -->
+</head> <!-- Fecha o cabeçalho -->
+
+<body> <!-- Parte visível do site -->
+
+  <nav> <!-- Barra de navegação com links para as seções -->
+    <a href="#capa">Capa</a>
+    <a href="#p1">Universo</a>
+    <a href="#p2">Mizi & Sua</a>
+    <a href="#p3">Till & Ivan</a>
+    <a href="#p4">Luka & Hyuna</a>
+    <a href="#p5">Músicas</a>
+  </nav>
+
+  <div id="capa" class="cartao" style="text-align: center;"> <!-- Cartão da capa centralizado -->
+    <h1>ALIEN STAGE</h1> <!-- Título principal -->
+    <p>Um projeto musical animado criado por VIVINOS e QMENG que mistura ficção científica, drama e duelos vocais pela sobrevivência.</p>
+    <img src="https://i.imgur.com/pmV94RG.jpeg" alt="Capa Alien Stage" class="capa-img"> <!-- Imagem fixa da capa -->
+  </div>
+
+  <div id="p1" class="cartao"> <!-- Página 1: universo -->
+    <h2>1. Universo</h2> <!-- Subtítulo da seção -->
+    <p>No universo de Alien Stage, os alienígenas (Segyein) dominaram a Terra e tratam os seres humanos como animais de estimação e entretenimento para o público intergaláctico. Jovens humanos são treinados no Jardim Anakt para cantar e disputar o Alien Stage, um reality show musical transmitido ao vivo onde quem perde cada duelo é eliminado.</p>
+    <p>Além das apresentações e da tensão nos palcos, a história acompanha os laços de amizade, rivalidade e afeto formados entre os competidores sob um sistema cruel. Ao mesmo tempo, um grupo rebelde atua para resgatar os humanos e enfrentar o domínio alienígena.</p>
+  </div>
+
+  <div id="p2" class="cartao"> <!-- Página 2: Mizi e Sua -->
+    <h2>2. Mizi & Sua</h2>
+    <p>Criadas juntas no Jardim Anakt, protagonizam o duelo de abertura da 50ª edição marcado por afeto e sacrifício.</p>
+
+    <div id="t-mizi" class="personagem"> <!-- Cartão da Mizi -->
+      <h3>Mizi</h3> <!-- Nome do personagem -->
+      <img src="https://i.imgur.com/T4QxkOd.jpeg" alt="Foto da Mizi"> <!-- Imagem fixa da Mizi -->
+      <p><strong>Quem é:</strong> Garota de cabelo rosa e olhos dourados, conhecida pelo jeito alegre, carinhoso e otimista no Jardim Anakt. Tem uma ligação profunda com Sua, sobrevive ao Round 1 em choque após a perda da amiga e depois passa a lutar ao lado da rebelião humana.</p>
+      <p><strong>Músicas:</strong> My Clematis, Ruler of My Heart e Karma.</p>
+    </div>
+
+    <div id="t-sua" class="personagem"> <!-- Cartão da Sua -->
+      <h3>Sua</h3>
+      <img src="https://i.imgur.com/LZCQiOK.jpeg" alt="Foto da Sua"> <!-- Imagem fixa da Sua -->
+      <p><strong>Quem é:</strong> Garota de cabelo preto curto e olhar sereno, reservada e muito protetora com Mizi, a quem vê como seu único porto seguro. Sabendo das regras cruéis do palco, escolhe cantar menos pontos de propósito no Round 1 para garantir que Mizi sobreviva.</p>
+      <p><strong>Músicas:</strong> My Clematis, Sweet Dream e Karma.</p>
+    </div>
+  </div>
+
+  <div id="p3" class="cartao"> <!-- Página 3: Till e Ivan -->
+    <h2>3. Till & Ivan</h2>
+    <p>Rivais e amigos de infância que trazem performances intensas e emocionais nos rounds mais decisivos da competição.</p>
+
+    <div id="t-till" class="personagem"> <!-- Cartão do Till -->
+      <h3>Till</h3>
+      <img src="https://i.imgur.com/4yV30fN.jpeg" alt="Foto do Till"> <!-- Imagem fixa do Till -->
+      <p><strong>Quem é:</strong> Jovem de cabelo cinza e temperamento rebelde que detesta o controle dos alienígenas e se expressa compondo e tocando guitarra. Nutre uma paixão sincera por Mizi desde a infância, vence o Round 2 improvisando sua própria música e enfrenta traumas pesados nos duelos seguintes.</p>
+      <p><strong>Músicas:</strong> Unknown (Till The End), Cure e Blink Gone.</p>
+    </div>
+
+    <div id="t-ivan" class="personagem"> <!-- Cartão do Ivan -->
+      <h3>Ivan</h3>
+      <img src="https://i.imgur.com/OUktUGg.jpeg" alt="Foto do Ivan"> <!-- Imagem fixa do Ivan -->
+      <p><strong>Quem é:</strong> Aluno modelo de cabelo preto, muito popular entre os alienígenas por sua aparência e postura elegante, mas que esconde um lado solitário e intenso. É profundamente devotado a Till desde criança e, no Round 6, decide se sacrificar para salvar a vida dele.</p>
+      <p><strong>Músicas:</strong> Black Sorrow e Cure.</p>
+    </div>
+  </div>
+
+  <div id="p4" class="cartao"> <!-- Página 4: Luka e Hyuna -->
+    <h2>4. Luka & Hyuna</h2>
+    <p>Dois lados opostos desse universo: o ídolo absoluto controlado pelos alienígenas e a líder rebelde que luta pela liberdade humana.</p>
+
+    <div id="t-luka" class="personagem"> <!-- Cartão do Luka -->
+      <h3>Luka</h3>
+      <img src="https://i.imgur.com/rJm58p4.jpeg" alt="Foto do Luka"> <!-- Imagem fixa do Luka -->
+      <p><strong>Quem é:</strong> Cantor loiro, frágil fisicamente, mas considerado o competidor perfeito e vencedor da 49ª edição do Alien Stage. No palco, age de forma fria e manipuladora, imitando gestos das pessoas perdidas por seus adversários para desestabilizá-los emocionalmente.</p>
+      <p><strong>Músicas:</strong> Ruler of My Heart, Blink Gone, Sweet Dream e Wiege.</p>
+    </div>
+
+    <div id="t-hyuna" class="personagem"> <!-- Cartão da Hyuna -->
+      <h3>Hyuna</h3>
+      <img src="https://i.imgur.com/HPOSqWn.jpeg" alt="Foto da Hyuna"> <!-- Imagem fixa da Hyuna -->
+      <p><strong>Quem é:</strong> Ex-participante do Jardim Anakt de personalidade forte, corajosa e carismática que conseguiu escapar da arena, perdendo uma das pernas no processo. Hoje atua como uma das principais líderes da resistência humana para resgatar os competidores.</p>
+      <p><strong>Músicas:</strong> All-in e Wiege.</p>
+    </div>
+  </div>
+
+  <div id="p5" class="cartao"> <!-- Página 5: músicas -->
+    <h2>5. Músicas</h2>
+    <p>Veja a lista das principais músicas por round ou volte para a <a href="#capa">capa</a>.</p>
+
+    <ul id="t-mus"> <!-- Lista com marcadores -->
+      <li><strong>Round 1:</strong> My Clematis — Mizi e Sua.</li>
+      <li><strong>Round 2:</strong> Unknown (Till The End) — Till.</li>
+      <li><strong>Round 3:</strong> Black Sorrow — Ivan.</li>
+      <li><strong>Round 5:</strong> Ruler of My Heart — Luka e Mizi.</li>
+      <li><strong>Round 6:</strong> Cure — Ivan e Till.</li>
+      <li><strong>Round 7:</strong> Blink Gone — Luka e Till.</li>
+      <li><strong>Extra:</strong> All-in — Hyuna.</li>
+    </ul>
+  </div>
+
+</body> <!-- Fecha o corpo do site -->
+</html> <!-- Fecha o HTML -->                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
